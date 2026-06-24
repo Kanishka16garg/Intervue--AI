@@ -341,3 +341,5 @@ Migrations live in `supabase/migrations/001_init.sql` and define:
 *Built with Next.js · FastAPI · Supabase · Gemini 2.0 Flash Live · LangGraph · pgvector*
 
 </div>
+#   I n t e r v u e - A I  
+ 
